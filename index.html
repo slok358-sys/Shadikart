@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShadiKart — Plan Your Dream Wedding | Venues, Photography & More</title>
+    <meta name="description" content="Find the best wedding vendors — venues, photographers, bridal wear, makeup artists, caterers and decorators. Plan your perfect wedding with ShadiKart.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="premium-theme">
+    <header class="navbar" id="top">
+        <div class="logo"><a href="index.html" class="logo-text">Shadi<span class="highlight">Kart</span></a></div>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="venues.html">Venues</a>
+            <a href="wedding-photographers.html">Vendors</a>
+            <a href="blog.html">Ideas</a>
+            <a href="bookings.html">Admin</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-tag">India's Premium Wedding Platform</span>
+            <h1>Your Dream Wedding,<br>Curated to Perfection</h1>
+            <p>Discover handpicked venues, top-tier photographers, and bespoke bridal wear to bring your vision to life.</p>
+            
+            <div class="hero-glass-search" id="heroSearch">
+                <div class="search-input-group">
+                    <label>What are you looking for?</label>
+                    <select id="vendorType">
+                        <option value="" disabled selected>Select vendor type</option>
+                        <option value="venues.html">Wedding Venues</option>
+                        <option value="wedding-photographers.html">Wedding Photographers</option>
+                        <option value="bridal-makeup-artists.html">Bridal Makeup Artists</option>
+                        <option value="wedding-decorators.html">Wedding Decorators</option>
+                        <option value="wedding-planners.html">Wedding Planners</option>
+                        <option value="bridal-mehendi-artists.html">Bridal Mehendi Artists</option>
+                        <option value="wedding-catering.html">Wedding Catering</option>
+                        <option value="wedding-cards.html">Wedding Cards</option>
+                        <option value="dj.html">DJ</option>
+                        <option value="wedding-entertainment.html">Wedding Entertainment</option>
+                        <option value="family-makeup.html">Family Makeup</option>
+                        <option value="sangeet-choreographers.html">Sangeet Choreographers</option>
+                        <option value="wedding-photographers.html">Pre Wedding Photographers</option>
+                        <option value="bridal-wear.html">Bridal Wear</option>
+                        <option value="wedding-jewellery.html">Wedding Jewellery</option>
+                        <option value="trousseau-packers.html">Trousseau Packers</option>
+                        <option value="wedding-favors.html">Wedding Favors</option>
+                        <option value="groom-wear.html">Groom Wear</option>
+                        <option value="wedding-cakes.html">Wedding Cakes</option>
+                        <option value="wedding-pandits-priests.html">Wedding Pandits / Priests</option>
+                        <option value="bartenders.html">Bartenders</option>
+                        <option value="wedding-accessories.html">Wedding Accessories</option>
+                        <option value="pre-wedding-shoot-locations.html">Pre Wedding Shoot Locations</option>
+                        <option value="beauty-and-wellness.html">Beauty and Wellness</option>
+                    </select>
+                </div>
+                <div class="search-divider"></div>
+                <div class="search-input-group">
+                    <label>Where?</label>
+                    <select id="citySelect">
+                        <option value="" disabled selected>Select city</option>
+                        <option value="ara">Ara</option>
+                        <option value="patna">Patna</option>
+                        <option value="buxar">Buxar</option>
+                        <option value="dumraon">Dumraon</option>
+                    </select>
+                </div>
+                <button class="search-btn-primary" onclick="handleHeroSearch()">Search Vendors</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW HOW IT WORKS -->
+    <section class="how-it-works">
+        <div class="section-header-center">
+            <span class="section-subtitle">Simplify Your Planning</span>
+            <h2>How ShadiKart Works</h2>
+        </div>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-icon">1</div>
+                <h3>Discover</h3>
+                <p>Browse through our curated list of premium vendors and verified venues.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-icon">2</div>
+                <h3>Compare</h3>
+                <p>Request quotes, check availability, and read authentic reviews.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-icon">3</div>
+                <h3>Celebrate</h3>
+                <p>Book with confidence and enjoy a seamless, stress-free wedding day.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="section-header-center">
+            <span class="section-subtitle">Find Everything You Need</span>
+            <h2>Popular Categories</h2>
+        </div>
+        <div class="category-grid-premium" id="categoryGrid">
+            <a href="venues.html" class="cat-card-premium" style="background-image: url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=600&q=80');">
+                <div class="cat-card-content">
+                    <h3>Venues</h3>
+                    <p>Banquets, Farms & Resorts</p>
+                </div>
+            </a>
+            <a href="wedding-photographers.html" class="cat-card-premium" style="background-image: url('https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=600&q=80');">
+                <div class="cat-card-content">
+                    <h3>Photography</h3>
+                    <p>Candid & Traditional</p>
+                </div>
+            </a>
+            <a href="bridal-wear.html" class="cat-card-premium" style="background-image: url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80');">
+                <div class="cat-card-content">
+                    <h3>Bridal Wear</h3>
+                    <p>Lehengas & Trousseau</p>
+                </div>
+            </a>
+            <a href="bridal-makeup-artists.html" class="cat-card-premium" style="background-image: url('https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80');">
+                <div class="cat-card-content">
+                    <h3>Makeup</h3>
+                    <p>Bridal & Party</p>
+                </div>
+            </a>
+        </div>
+        <div class="text-center mt-4">
+            <a href="javascript:void(0)" class="btn-outline" id="loadCategoriesBtn" onclick="loadAllCategories()">View All Categories</a>
+        </div>
+    </section>
+
+    <!-- FEATURED VENUES -->
+    <section class="product-section">
+        <div class="section-header">
+            <div>
+                <span class="section-subtitle">Exquisite Locations</span>
+                <h2>Featured Venues</h2>
+            </div>
+            <a href="venues.html" class="view-all-link">View All Venues →</a>
+        </div>
+        <div class="product-grid">
+            <div class="product-card" data-product="Royal Palace Banquet" data-price="₹3,50,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80');">
+                    <span class="badge">Premium</span>
+                    <span class="rating">⭐ 4.9</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Banquet Hall</span>
+                    <h3>Royal Palace Banquet</h3>
+                    <p class="product-desc">Luxury 1000-guest hall with grand chandeliers and valet parking.</p>
+                    <div class="product-footer">
+                        <div class="price-box">
+                            <p class="price">₹3,50,000</p>
+                        </div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-product="Garden Paradise Resort" data-price="₹2,25,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=600&q=80');">
+                    <span class="badge">Popular</span>
+                    <span class="rating">⭐ 4.8</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Outdoor Lawn</span>
+                    <h3>Garden Paradise Resort</h3>
+                    <p class="product-desc">Lush green lawns with poolside mandap setup for 500+ guests.</p>
+                    <div class="product-footer">
+                        <div class="price-box">
+                            <p class="price">₹2,25,000</p>
+                        </div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-product="Heritage Grand Hotel" data-price="₹5,00,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=600&q=80');">
+                    <span class="badge">Luxury</span>
+                    <span class="rating">⭐ 5.0</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">5-Star Hotel</span>
+                    <h3>Heritage Grand Hotel</h3>
+                    <p class="product-desc">Opulent ballrooms with 5-star catering and luxury accommodations.</p>
+                    <div class="product-footer">
+                        <div class="price-box">
+                            <p class="price">₹5,00,000</p>
+                        </div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLANNING GUIDES -->
+    <section class="product-section" style="background: var(--white);">
+        <div class="section-header">
+            <div>
+                <span class="section-subtitle">Expert Advice</span>
+                <h2>Planning Ideas & Inspiration</h2>
+            </div>
+            <a href="blog.html" class="view-all-link">Read More →</a>
+        </div>
+        <div class="blog-grid">
+            <a href="blog.html#dates" class="blog-card">
+                <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1506784951209-450b719463b2?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="blog-content">
+                    <span class="blog-tag">Planning</span>
+                    <h3>Best Marriage Dates 2025</h3>
+                    <p>Find the most auspicious dates for your celebration this year.</p>
+                </div>
+            </a>
+            <a href="blog.html#songs" class="blog-card">
+                <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="blog-content">
+                    <span class="blog-tag">Music</span>
+                    <h3>Top 50 Bridal Entry Songs</h3>
+                    <p>Trending Bollywood & fusion tracks for a grand entrance.</p>
+                </div>
+            </a>
+            <a href="blog.html#destination" class="blog-card">
+                <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="blog-content">
+                    <span class="blog-tag">Venues</span>
+                    <h3>Destination Bihar</h3>
+                    <p>Planning a royal destination wedding in the heart of Bihar.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeOrderModal()" aria-label="Close">&times;</button>
+            <div class="modal-header">
+                <h2>Book This Service</h2>
+                <p class="modal-product-name" id="modalProductName"></p>
+                <p class="modal-product-price" id="modalProductPrice"></p>
+            </div>
+            <form id="orderForm" onsubmit="submitOrder(event)">
+                <div class="form-group"><label for="customerName">Your Name *</label><input type="text" id="customerName" placeholder="Enter your full name" required></div>
+                <div class="form-group"><label for="customerPhone">Phone Number *</label><input type="tel" id="customerPhone" placeholder="Enter your phone number" required pattern="[0-9]{10}" title="Please enter a valid 10-digit phone number"></div>
+                <div class="form-group"><label for="customerEmail">Email (optional)</label><input type="email" id="customerEmail" placeholder="Enter your email"></div>
+                <div class="form-row">
+                    <div class="form-group"><label for="weddingDate">Wedding Date *</label><input type="date" id="weddingDate" required></div>
+                    <div class="form-group"><label for="eventType">Event Type</label><select id="eventType"><option value="wedding">Wedding</option><option value="engagement">Engagement</option><option value="reception">Reception</option><option value="mehendi">Mehendi</option><option value="haldi">Haldi</option><option value="sangeet">Sangeet</option></select></div>
+                </div>
+                <div class="form-group"><label for="customerNotes">Special Requirements (optional)</label><textarea id="customerNotes" placeholder="Any specific requirements, guest count, theme preferences..." rows="3"></textarea></div>
+                <button type="submit" class="submit-order-btn">Send Booking Inquiry →</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="successToast"><span class="toast-icon">✨</span><span>Booking inquiry sent! We'll contact you soon.</span></div>
+
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo"><a href="index.html" class="logo-text">Shadi<span class="highlight">Kart</span></a></div>
+                <p>Your one-stop destination for planning the perfect Indian wedding. Curated vendors, inspiring ideas, and expert advice.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Explore</h4>
+                <a href="venues.html">Venues</a>
+                <a href="wedding-photographers.html">Photographers</a>
+                <a href="venues.html">Bridal Wear</a>
+                <a href="wedding-photographers.html">Makeup Artists</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="blog.html">Blog</a>
+                <a href="#">Contact Support</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Wedding Inspiration</h4>
+                <p>Get trending ideas and tips delivered to your inbox.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email Address">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ShadiKart. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

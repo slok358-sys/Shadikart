@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Cards — ShadiKart</title>
+    <meta name="description" content="Capture your special moments with top photographers in Ara, Patna, Buxar and Dumraon.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="premium-theme">
+
+    <header class="navbar" id="top">
+        <div class="logo"><a href="index.html" class="logo-text">Shadi<span class="highlight">Kart</span></a></div>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="venues.html">Venues</a>
+            <a href="wedding-photographers.html" class="active">Vendors</a>
+            <a href="blog.html">Ideas</a>
+            <a href="bookings.html">Admin</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <div class="page-header" style="background: linear-gradient(rgba(28, 28, 28, 0.4), rgba(28, 28, 28, 0.8)), url('https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; padding: 6rem 5% 4rem; text-align: center; color: var(--white);">
+        <h1 style="font-family: var(--font-display); font-size: 3.5rem; font-weight: 800; margin-bottom: 0.5rem; text-shadow: 0 4px 15px rgba(0,0,0,0.3);">Wedding Cards</h1>
+        <p style="font-size: 1.2rem; font-weight: 300; opacity: 0.9; max-width: 600px; margin: 0 auto;">Discover top-rated professionals for wedding cards.</p>
+    </div>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar">
+        <div class="filter-group">
+            <label for="filterCity">City:</label>
+            <select id="filterCity" class="filter-select">
+                <option value="all">All Cities</option>
+                <option value="ara">Ara</option>
+                <option value="patna">Patna</option>
+                <option value="buxar">Buxar</option>
+                <option value="dumraon">Dumraon</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label for="filterType">Style:</label>
+            <select id="filterType" class="filter-select">
+                <option value="all">All Styles</option>
+                <option value="cinematic">Cinematic</option>
+                <option value="traditional">Traditional</option>
+                <option value="prewedding">Pre-Wedding</option>
+                <option value="drone">Drone/Aerial</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label for="filterBudget">Budget:</label>
+            <select id="filterBudget" class="filter-select">
+                <option value="all">Any Budget</option>
+                <option value="budget">Under ₹50,000</option>
+                <option value="standard">₹50,000 - ₹1,00,000</option>
+                <option value="premium">Above ₹1,00,000</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label for="filterSort">Sort By:</label>
+            <select id="filterSort" class="filter-select">
+                <option value="popular">Popularity</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+            </select>
+        </div>
+    </div>
+
+    <section class="product-section">
+        <div class="section-header">
+            <div>
+                <span class="section-subtitle">Top Professionals</span>
+                <h2>Explore Wedding Cards</h2>
+            </div>
+        </div>
+        
+        <div class="product-grid">
+            <div class="product-card" data-product="Premium Wedding Cards Package" data-price="₹1,50,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&w=1920&q=80'); filter: brightness(1.1);">
+                    <span class="badge">Best Seller</span>
+                    <span class="rating">⭐ 4.9</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Premium • Patna</span>
+                    <h3>Premium Wedding Cards</h3>
+                    <p class="product-desc">Top-rated professional services tailored exactly for your needs.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹1,50,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-product="Standard Wedding Cards Service" data-price="₹75,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&w=1920&q=80'); filter: grayscale(10%) contrast(1.1);">
+                    <span class="badge">Trending</span>
+                    <span class="rating">⭐ 4.8</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Standard • Ara</span>
+                    <h3>Standard Wedding Cards</h3>
+                    <p class="product-desc">Reliable and highly recommended professionals for your big day.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹75,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-product="Budget Wedding Cards Option" data-price="₹35,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&w=1920&q=80'); filter: brightness(0.9);">
+                    <span class="rating">⭐ 4.5</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Budget • Buxar</span>
+                    <h3>Budget Wedding Cards</h3>
+                    <p class="product-desc">Quality service that fits perfectly within your wedding budget.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹35,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-product="Luxury Wedding Cards Experience" data-price="₹2,50,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&w=1920&q=80'); filter: contrast(120%);">
+                    <span class="badge">Luxury</span>
+                    <span class="rating">⭐ 5.0</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Luxury • Destination</span>
+                    <h3>Luxury Wedding Cards</h3>
+                    <p class="product-desc">The ultimate premium experience offering unmatched quality and service.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹2,50,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 4rem;">
+            <a href="#" class="btn-outline">Load More Wedding Cards</a>
+        </div>
+    </section>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeOrderModal()" aria-label="Close">&times;</button>
+            <div class="modal-header">
+                <h2>Book This Service</h2>
+                <p class="modal-product-name" id="modalProductName"></p>
+                <p class="modal-product-price" id="modalProductPrice"></p>
+            </div>
+            <form id="orderForm" onsubmit="submitOrder(event)">
+                <div class="form-group"><label for="customerName">Your Name *</label><input type="text" id="customerName" placeholder="Enter your full name" required></div>
+                <div class="form-group"><label for="customerPhone">Phone Number *</label><input type="tel" id="customerPhone" placeholder="Enter your phone number" required pattern="[0-9]{10}"></div>
+                <div class="form-group"><label for="customerEmail">Email (optional)</label><input type="email" id="customerEmail" placeholder="Enter your email"></div>
+                <div class="form-row">
+                    <div class="form-group"><label for="weddingDate">Wedding Date *</label><input type="date" id="weddingDate" required></div>
+                    <div class="form-group"><label for="eventType">Event Type</label><select id="eventType"><option value="wedding">Wedding</option><option value="engagement">Engagement</option><option value="reception">Reception</option></select></div>
+                </div>
+                <div class="form-group"><label for="customerNotes">Notes</label><textarea id="customerNotes" rows="3"></textarea></div>
+                <button type="submit" class="submit-order-btn">Send Inquiry →</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="successToast"><span class="toast-icon">✨</span><span>Booking inquiry sent!</span></div>
+
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo"><a href="index.html" class="logo-text">Shadi<span class="highlight">Kart</span></a></div>
+                <p>Your one-stop destination for planning the perfect Indian wedding. Curated vendors, inspiring ideas, and expert advice.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Explore</h4>
+                <a href="venues.html">Venues</a>
+                <a href="wedding-photographers.html">Photographers</a>
+                <a href="venues.html">Bridal Wear</a>
+                <a href="wedding-photographers.html">Makeup Artists</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="blog.html">Blog</a>
+                <a href="#">Contact Support</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Wedding Inspiration</h4>
+                <p>Get trending ideas and tips delivered to your inbox.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email Address">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ShadiKart. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

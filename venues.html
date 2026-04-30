@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Venues in Bihar — ShadiKart</title>
+    <meta name="description" content="Find the best wedding venues in Ara, Patna, Buxar and Dumraon. Banquet halls, gardens and resorts.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="premium-theme">
+
+    <header class="navbar" id="top">
+        <div class="logo"><a href="index.html" class="logo-text">Shadi<span class="highlight">Kart</span></a></div>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="venues.html" class="active">Venues</a>
+            <a href="wedding-photographers.html">Vendors</a>
+            <a href="blog.html">Ideas</a>
+            <a href="bookings.html">Admin</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <div class="page-header" style="background: linear-gradient(rgba(28, 28, 28, 0.5), rgba(28, 28, 28, 0.8)), url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; padding: 6rem 5% 4rem; text-align: center; color: var(--white);">
+        <h1 style="font-family: var(--font-display); font-size: 3.5rem; font-weight: 800; margin-bottom: 0.5rem; text-shadow: 0 4px 15px rgba(0,0,0,0.3);">Wedding Venues</h1>
+        <p style="font-size: 1.2rem; font-weight: 300; opacity: 0.9; max-width: 600px; margin: 0 auto;">Find the perfect backdrop for your big day in Bihar. Browse exquisite banquets, lush gardens, and luxury resorts.</p>
+    </div>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar">
+        <div class="filter-group">
+            <label for="filterCity">City:</label>
+            <select id="filterCity" class="filter-select">
+                <option value="all">All Cities</option>
+                <option value="ara">Ara</option>
+                <option value="patna">Patna</option>
+                <option value="buxar">Buxar</option>
+                <option value="dumraon">Dumraon</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label for="filterType">Venue Type:</label>
+            <select id="filterType" class="filter-select">
+                <option value="all">All Types</option>
+                <option value="banquet">Banquet Hall</option>
+                <option value="resort">Resort / Lawn</option>
+                <option value="heritage">Heritage / Haveli</option>
+                <option value="hotel">5-Star Hotel</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label for="filterGuests">Guests:</label>
+            <select id="filterGuests" class="filter-select">
+                <option value="all">Any Capacity</option>
+                <option value="small">&lt; 200 Guests</option>
+                <option value="medium">200 - 500 Guests</option>
+                <option value="large">500+ Guests</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label for="filterSort">Sort By:</label>
+            <select id="filterSort" class="filter-select">
+                <option value="popular">Popularity</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+            </select>
+        </div>
+    </div>
+
+    <section class="product-section">
+        <div class="section-header">
+            <div>
+                <span class="section-subtitle">24 Venues Found</span>
+                <h2>Explore Venues</h2>
+            </div>
+        </div>
+        <div class="product-grid">
+            <!-- 1 -->
+            <div class="product-card" data-product="Royal Palace Banquet" data-price="₹3,50,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80');">
+                    <span class="badge">Premium</span>
+                    <span class="rating">⭐ 4.9</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Banquet Hall • Patna</span>
+                    <h3>Royal Palace Banquet</h3>
+                    <p class="product-desc">Luxury 1000-guest hall with grand chandeliers and valet parking.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹3,50,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <!-- 2 -->
+            <div class="product-card" data-product="Garden Paradise Resort" data-price="₹2,25,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=600&q=80');">
+                    <span class="badge">Popular</span>
+                    <span class="rating">⭐ 4.8</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Outdoor • Ara</span>
+                    <h3>Garden Paradise Resort</h3>
+                    <p class="product-desc">Lush green lawns with poolside mandap setup for 500+ guests.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹2,25,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <!-- 3 -->
+            <div class="product-card" data-product="Ganges View Resort" data-price="₹4,00,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=600&q=80');">
+                    <span class="badge">Exclusive</span>
+                    <span class="rating">⭐ 4.9</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Destination • Buxar</span>
+                    <h3>Ganges View Resort</h3>
+                    <p class="product-desc">Stunning riverview ceremony setup with luxury stay for 200 guests.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹4,00,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <!-- 4 -->
+            <div class="product-card" data-product="Heritage Haveli" data-price="₹2,80,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=600&q=80');">
+                    <span class="rating">⭐ 4.7</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Heritage • Dumraon</span>
+                    <h3>Heritage Haveli</h3>
+                    <p class="product-desc">Traditional architecture with royal courtyard, perfect for intimate weddings.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹2,80,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <!-- 5 -->
+            <div class="product-card" data-product="Crystal Ballroom" data-price="₹1,50,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80');">
+                    <span class="badge">Value</span>
+                    <span class="rating">⭐ 4.6</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Banquet • Patna</span>
+                    <h3>Crystal Ballroom</h3>
+                    <p class="product-desc">Modern indoor hall with LED lighting and central air conditioning.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹1,50,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+            <!-- 6 -->
+            <div class="product-card" data-product="The Grand Lawn" data-price="₹1,80,000">
+                <div class="product-img-container" style="background-image: url('https://images.unsplash.com/photo-1511556820780-d912e42b4980?auto=format&fit=crop&w=600&q=80');">
+                    <span class="rating">⭐ 4.5</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Garden • Buxar</span>
+                    <h3>The Grand Lawn</h3>
+                    <p class="product-desc">Massive 2000+ guest capacity open garden with grand entrance gate.</p>
+                    <div class="product-footer">
+                        <div class="price-box"><p class="price">₹1,80,000</p></div>
+                        <button class="order-btn-icon" onclick="openOrderModal(this)">Book</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 4rem;">
+            <a href="#" class="btn-outline">Load More Venues</a>
+        </div>
+    </section>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeOrderModal()" aria-label="Close">&times;</button>
+            <div class="modal-header">
+                <h2>Book This Service</h2>
+                <p class="modal-product-name" id="modalProductName"></p>
+                <p class="modal-product-price" id="modalProductPrice"></p>
+            </div>
+            <form id="orderForm" onsubmit="submitOrder(event)">
+                <div class="form-group"><label for="customerName">Your Name *</label><input type="text" id="customerName" placeholder="Enter your full name" required></div>
+                <div class="form-group"><label for="customerPhone">Phone Number *</label><input type="tel" id="customerPhone" placeholder="Enter your phone number" required pattern="[0-9]{10}"></div>
+                <div class="form-group"><label for="customerEmail">Email (optional)</label><input type="email" id="customerEmail" placeholder="Enter your email"></div>
+                <div class="form-row">
+                    <div class="form-group"><label for="weddingDate">Wedding Date *</label><input type="date" id="weddingDate" required></div>
+                    <div class="form-group"><label for="eventType">Event Type</label><select id="eventType"><option value="wedding">Wedding</option><option value="engagement">Engagement</option><option value="reception">Reception</option></select></div>
+                </div>
+                <div class="form-group"><label for="customerNotes">Notes</label><textarea id="customerNotes" rows="3"></textarea></div>
+                <button type="submit" class="submit-order-btn">Send Inquiry →</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="successToast"><span class="toast-icon">✨</span><span>Booking inquiry sent!</span></div>
+
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo"><a href="index.html" class="logo-text">Shadi<span class="highlight">Kart</span></a></div>
+                <p>Your one-stop destination for planning the perfect Indian wedding. Curated vendors, inspiring ideas, and expert advice.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Explore</h4>
+                <a href="venues.html">Venues</a>
+                <a href="wedding-photographers.html">Photographers</a>
+                <a href="venues.html">Bridal Wear</a>
+                <a href="wedding-photographers.html">Makeup Artists</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="blog.html">Blog</a>
+                <a href="#">Contact Support</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Wedding Inspiration</h4>
+                <p>Get trending ideas and tips delivered to your inbox.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email Address">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ShadiKart. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
